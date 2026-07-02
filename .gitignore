@@ -9,6 +9,8 @@ venv/
 
 logs/
 
+bkps/
+
 .airflow/
 
 .idea/
